@@ -38,5 +38,8 @@ I enjoy building small yet practical tools that bring AI capabilities into real 
 ![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
 ![Grafana](https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
+## Support my open-source work
 
+If you find my open-source projects useful, you can support my work on Ko-fi.
 
+[![Ko-fi](https://img.shields.io/badge/Ko--fi-Support%20my%20work-FF5E5B?style=flat-square&logo=ko-fi&logoColor=white)](https://ko-fi.com/devcxl)
